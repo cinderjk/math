@@ -23,7 +23,7 @@
 	"devDependencies": {
 		"@tailwindcss/vite": "^4.2.2",
 		"tailwindcss": "^4.2.2",
-		"wrangler": "^4.83.0"
+		"wrangler": "^4.104.0"
 	},
 	"engines": {
 		"node": ">=22"
